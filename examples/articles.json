@@ -1,0 +1,105 @@
+[
+  {
+    "id": "P001",
+    "title": "Graph Models",
+    "year": 2017,
+    "authors": [
+      "Author 1"
+    ],
+    "venue": "Demo",
+    "referenced_works": []
+  },
+  {
+    "id": "P002",
+    "title": "Network Sampling",
+    "year": 2018,
+    "authors": [
+      "Author 2"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P001"
+    ]
+  },
+  {
+    "id": "P003",
+    "title": "Measuring Centrality",
+    "year": 2019,
+    "authors": [
+      "Author 3"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P001"
+    ]
+  },
+  {
+    "id": "P004",
+    "title": "Citation Patterns",
+    "year": 2020,
+    "authors": [
+      "Author 4"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P001",
+      "P002",
+      "P003"
+    ]
+  },
+  {
+    "id": "P005",
+    "title": "Graph Layouts",
+    "year": 2021,
+    "authors": [
+      "Author 5"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P001",
+      "P003"
+    ]
+  },
+  {
+    "id": "P006",
+    "title": "Local Communities",
+    "year": 2022,
+    "authors": [
+      "Author 6"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P002",
+      "P003"
+    ]
+  },
+  {
+    "id": "P007",
+    "title": "Network Comparison",
+    "year": 2023,
+    "authors": [
+      "Author 7"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P002",
+      "P004",
+      "P005"
+    ]
+  },
+  {
+    "id": "P008",
+    "title": "Citation Maps",
+    "year": 2024,
+    "authors": [
+      "Author 8"
+    ],
+    "venue": "Demo",
+    "referenced_works": [
+      "P001",
+      "P005",
+      "P006",
+      "P007"
+    ]
+  }
+]

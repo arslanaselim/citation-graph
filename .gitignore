@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
